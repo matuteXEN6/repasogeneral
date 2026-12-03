@@ -1,0 +1,25 @@
+# Compilados y binarios (C / C++)
+*.exe
+*.o
+*.obj
+*.out
+a.out
+*.a
+*.so
+*.dll
+build/
+bin/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+
+# Editores y sistema operativo
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
